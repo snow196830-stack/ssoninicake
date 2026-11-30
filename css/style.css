@@ -41,9 +41,9 @@ body {
   word-break: keep-all;
   overflow-wrap: break-word;
   background-color: var(--paper);
-  background-image:
-    radial-gradient(120% 70% at 50% -10%, #fdfaf3 0%, #f6efe2 42%, #ede2ce 78%, #e6d8c1 100%);
-  background-attachment: fixed;
+  background-image: radial-gradient(130% 1100px at 50% 0%, #fdfaf3 0%, #f7f0e3 38%, rgba(236, 225, 207, 0) 100%);
+  background-repeat: no-repeat;
+  background-size: 100% 1200px;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
 }
@@ -67,6 +67,12 @@ body {
   z-index: 9989;
   pointer-events: none;
   background: radial-gradient(140% 100% at 50% 40%, transparent 55%, rgba(90, 64, 32, .13) 100%);
+}
+
+html[data-lang="ja"] body,
+html[data-lang="zh"] body {
+  word-break: normal;
+  line-break: strict;
 }
 
 img { max-width: 100%; display: block; }
