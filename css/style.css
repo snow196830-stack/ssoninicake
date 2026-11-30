@@ -1142,7 +1142,7 @@ a { color: inherit; }
 .qr-frame::before { top: -4px; left: -4px; border-right: 0; border-bottom: 0; }
 .qr-frame::after { bottom: -4px; right: -4px; border-left: 0; border-top: 0; }
 
-.qr-frame img { width: clamp(88px, 8.4vw, 112px); height: auto; image-rendering: pixelated; }
+.qr-frame img { width: clamp(104px, 9.2vw, 128px); height: auto; image-rendering: pixelated; }
 
 .qr-note {
   margin: 18px 0 0;
@@ -1681,10 +1681,10 @@ body.lb-open { overflow: hidden; }
     justify-content: center;
     gap: 1px;
     padding: 8px 2px 7px;
-    font-size: 8.5px;
-    letter-spacing: .04em;
+    font-size: 9px;
+    letter-spacing: .02em;
   }
-  .index-nav a span.n { font-size: 7px; letter-spacing: .1em; }
+  .index-nav a span.n { font-size: 7.5px; letter-spacing: .1em; }
   .showcase { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
   .cake-card { padding: 4px 4px 0; }
   .card-cap { padding: 6px 2px 7px; }
