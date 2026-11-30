@@ -95,10 +95,10 @@ a { color: inherit; }
 
 .page-frame { position: fixed; inset: 0; z-index: 9975; pointer-events: none; }
 
-.page-frame::before,
-.page-frame::after {
+.page-frame::before {
   content: "";
   position: absolute;
+  top: 0;
   left: 0;
   right: 0;
   height: 8px;
@@ -106,9 +106,6 @@ a { color: inherit; }
   background-size: 96px 96px;
   box-shadow: inset 0 -1px 0 rgba(197, 155, 79, .55), inset 0 1px 0 rgba(0, 0, 0, .35);
 }
-
-.page-frame::before { top: 0; }
-.page-frame::after { bottom: 0; }
 
 /* ---------- ribbon bar (utility) ---------- */
 .ribbon {
@@ -529,7 +526,8 @@ a { color: inherit; }
 }
 
 .seal-in {
-  font-family: var(--script);
+  font-family: var(--display);
+  font-weight: 700;
   font-size: clamp(30px, 3.6vw, 44px);
   line-height: 1;
   color: #F3D6A6;
@@ -1621,8 +1619,7 @@ body.lb-open { overflow: hidden; }
 @media (max-width: 680px) {
   body { font-size: 17px; }
   .wrap { width: calc(100% - 30px); }
-  .page-frame::before,
-  .page-frame::after { height: 6px; background-size: 72px 72px; }
+  .page-frame::before { height: 6px; background-size: 72px 72px; }
   .ribbon-in { padding: 4px 0; }
   .rb-side { font-size: 7.5px; letter-spacing: .2em; }
   .rb-side.is-right { display: none; }
