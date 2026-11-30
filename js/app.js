@@ -9,7 +9,7 @@
     lang: localStorage.getItem('ssonini-lang') || 'ko',
     filter: 'all',
     shown: 0,
-    chunk: 24,
+    chunk: 16,
     list: []
   };
 
