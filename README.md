@@ -3,7 +3,7 @@
 서울 마곡 **쏘니니케이크**의 빈티지 영국 신문 스타일 원페이지 홈페이지입니다.
 사진 중심(photo-first)으로 구성했고, 예약·상담 유입은 **네이버 플레이스**와 **카카오톡 채널** 두 곳으로만 연결됩니다.
 
-- Live: https://snow196830-stack.github.io/ssonini-cake/
+- Live: https://snow196830-stack.github.io/ssoninicake/
 - Instagram: https://www.instagram.com/ssonini.cake/
 - Naver Place: https://map.naver.com/p/entry/place/1741679091
 - KakaoTalk Channel: https://pf.kakao.com/_KPNxnb
