@@ -156,6 +156,7 @@
       });
     }, { rootMargin: '-40% 0px -52% 0px', threshold: 0 });
     Object.keys(map).forEach(function (id) { io.observe(document.getElementById(id)); });
+    setCurrent(Object.keys(map)[0]);
   }
 
   /* ---------------- gallery ---------------- */
