@@ -125,11 +125,14 @@ window.PHOTOS = [
 ];
 window.FEATURED = [
 {"i":1,"name":"Wine Santa"},
+{"i":26,"name":"Snowfall Santa"},
 {"i":14,"name":"Strawberry Tree"},
 {"i":31,"name":"Fallen Santa"},
-{"i":26,"name":"Snowfall Santa"},
 {"i":36,"name":"Santa Bear"},
-{"i":45,"name":"Winter Village"},
 {"i":42,"name":"Christmas Market"},
-{"i":55,"name":""}
+{"i":45,"name":"Winter Village"},
+{"i":24,"name":"Snowman Melt"},
+{"i":11,"name":"Reindeer Night"},
+{"i":7,"name":"Snowy Log"},
+{"i":55,"name":"Christmas Table"}
 ];
