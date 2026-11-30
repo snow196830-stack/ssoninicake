@@ -99,7 +99,7 @@
     box.innerHTML = showcase.list.map(function (p, k) {
       var f = FEATURED.filter(function (x) { return x.i === p.i; })[0] || {};
       var name = f.name || t('filter.' + p.c);
-      return '<button class="cake-card" type="button" data-idx="' + k + '"' +
+      return '<button class="cake-card" type="button" data-idx="' + k + '" data-name="' + name + '"' +
         ' aria-label="' + name + ' \u2014 ' + t('slide.collection') + '">' +
         '<span class="card-mat"><img src="images/thumb/' + p.s + '.jpg" alt="' + name + ' cake"' +
         ' width="' + p.w + '" height="' + p.h + '"' +
@@ -121,6 +121,12 @@
   function updateShowcaseText() {
     var lab = $('#showcase .more-label');
     if (lab) lab.textContent = t('collection.more');
+    $$('#showcase .cake-card[data-idx]').forEach(function (c) {
+      var name = c.getAttribute('data-name') || '';
+      c.setAttribute('aria-label', name + ' \u2014 ' + t('slide.collection'));
+      var img = c.querySelector('img');
+      if (img) img.alt = name + ' cake';
+    });
   }
 
   function initShowcase() {
