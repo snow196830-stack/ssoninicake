@@ -1162,37 +1162,33 @@ a { color: inherit; }
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  border-bottom: 1px solid rgba(30, 58, 47, .2);
-  background: linear-gradient(180deg, rgba(30, 58, 47, .05), rgba(30, 58, 47, 0));
+  gap: clamp(14px, 3vw, 44px);
+  padding: 0 clamp(14px, 2.4vw, 28px);
+  border-bottom: 1px solid rgba(30, 58, 47, .18);
 }
 
 .tablist button {
   appearance: none;
   background: transparent;
   border: 0;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
   color: var(--ink-3);
   font-family: var(--sans);
   font-size: 9.5px;
-  letter-spacing: .26em;
+  letter-spacing: .24em;
   text-transform: uppercase;
-  padding: 15px 24px;
+  padding: 17px 4px 14px;
   cursor: pointer;
   position: relative;
-  transition: color .2s, background .2s;
+  transition: color .2s, border-color .2s;
 }
 
 .tablist button:hover { color: var(--wine); }
 
-.tablist button[aria-selected="true"] { color: var(--wine); background: rgba(252, 247, 236, .8); }
-
-.tablist button[aria-selected="true"]::after {
-  content: "";
-  position: absolute;
-  left: 12px;
-  right: 12px;
-  bottom: -1px;
-  height: 2px;
-  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+.tablist button[aria-selected="true"] {
+  color: var(--wine);
+  border-bottom-color: var(--gold);
 }
 
 .tabpanel { display: none; padding: clamp(18px, 2.6vw, 34px); }
