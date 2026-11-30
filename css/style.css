@@ -1142,7 +1142,7 @@ a { color: inherit; }
 .qr-frame::before { top: -4px; left: -4px; border-right: 0; border-bottom: 0; }
 .qr-frame::after { bottom: -4px; right: -4px; border-left: 0; border-top: 0; }
 
-.qr-frame img { width: clamp(104px, 9.2vw, 128px); height: auto; image-rendering: auto; }
+.qr-frame img { width: 150px; height: auto; max-width: 100%; image-rendering: auto; }
 
 .qr-note {
   margin: 18px 0 0;
