@@ -174,6 +174,13 @@ a { color: inherit; }
   box-shadow: 0 0 0 1px rgba(255, 255, 255, .38), 0 1px 2px rgba(0, 0, 0, .45);
 }
 
+/* Photographic flag (KO uses the original 3:2 image; cover crops only its white margin) */
+.lang img.flag {
+  object-fit: cover;
+  object-position: center;
+  background: #fff;
+}
+
 .lang .lang-code { line-height: 1; padding-top: 1px; }
 
 .lang button:hover { color: var(--gold-3); background: rgba(255, 255, 255, .08); }
