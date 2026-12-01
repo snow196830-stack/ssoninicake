@@ -23,6 +23,7 @@ ssonini-cake/
 │   ├── qr-naver.png/svg  # 네이버 플레이스 QR (화면에는 svg 사용)
 │   ├── qr-kakao.png/svg  # 카카오톡 채널 QR (화면에는 svg 사용)
 │   ├── qr-instagram.png/svg # 인스타그램 @ssonini.cake QR (화면에는 svg 사용)
+│   ├── flag-kr.jpg       # 언어 전환 한국어 버튼용 태극기 원본 이미지(3:2, 클라이언트 제공 — 임의 편집 금지)
 │   └── photos.json       # 사진 메타데이터(순서·비율·카테고리)
 ├── preview-desktop.png   # 데스크톱 전체 화면 캡처
 └── preview-mobile.png    # 모바일 전체 화면 캡처
@@ -38,6 +39,8 @@ ssonini-cake/
   (`{ "i": 번호, "s": "파일명", "w": 가로, "h": 세로, "c": 카테고리 }`)
 - **카테고리**: `christmas` · `lettering` · `flower` · `character` · `celebration` · `dessert`
 - **문구 수정**: `js/i18n.js`의 `ko` / `en` / `ja` / `zh` 블록. 같은 키가 네 곳 모두 있어야 합니다.
+- **언어 버튼 국기**: 영어·일본어·중국어는 `index.html`의 인라인 SVG 심볼(`#flag-gb` / `#flag-jp` / `#flag-cn`)을 씁니다.
+  한국어만 `images/flag-kr.jpg` 실물 이미지를 `<img class="flag">`로 넣었으니, 그 파일은 원본 그대로 두고 교체하지 마세요.
 - **FAQ 수정**: `index.html`의 `#panel-faq` 안 `.acc-item` 블록 (질문·답변 모두 `data-i18n` 키로 관리)
 - **영업시간·주소**: `index.html`의 `hours.*`, `address.value` 문구와 하단 구조화 데이터(JSON-LD)
 
